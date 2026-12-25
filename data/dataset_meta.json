@@ -1,0 +1,13 @@
+{
+  "source_platform": "HuggingFace Hub",
+  "dataset_id": "puyang2025/seven-phishing-email-datasets",
+  "dataset_url": "https://huggingface.co/datasets/puyang2025/seven-phishing-email-datasets",
+  "original_rows": 203017,
+  "cleaned_unique_rows": 201933,
+  "used_rows": 25000,
+  "stratified_sampled": true,
+  "class_distribution": {
+    "safe_0": 13397,
+    "phishing_1": 11603
+  }
+}

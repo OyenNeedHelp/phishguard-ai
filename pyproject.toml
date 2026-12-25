@@ -1,0 +1,27 @@
+[project]
+name = "phishguard-ai"
+version = "1.0.0"
+description = "PhishGuard AI — Deteksi Email Phishing berbasis Deep Learning (BiLSTM + BERT-Mini + Ensemble)"
+authors = [
+    {name = "OyenNeedHelp"},
+]
+dependencies = [
+    "streamlit>=1.37.0",
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.5.0",
+    "plotly>=5.22.0",
+    "matplotlib>=3.9.0",
+    "seaborn>=0.13.0",
+    "safetensors>=0.4.0",
+]
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+
+[tool.pdm.scripts]
+app = "streamlit run app.py"
+train = "python src/train_models.py"
+download = "python src/download_assets.py"

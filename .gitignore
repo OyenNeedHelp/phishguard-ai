@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pdm-python
+.pdm-build/
+
+# Data mentah berukuran besar (unduh ulang via skrip)
+data/*.csv
+data/*.parquet
+!data/sample_emails.csv
+
+# Bobot base pretrained sebelum fine-tuning (tidak perlu di-commit; hanya model fine-tuned yang di-commit)
+models/bert_mini_pretrained/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
